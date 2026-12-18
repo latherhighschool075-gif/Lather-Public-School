@@ -27,16 +27,16 @@ export default function Footer() {
             <h3 className="font-heading text-2xl font-bold text-white tracking-wide">Stay Connected</h3>
             <p className="text-sm text-white/60 mt-1">Subscribe to receive school notifications, circulars, and seasonal newsletters.</p>
           </div>
-          <form onSubmit={handleNewsletterSubmit} className="flex w-full max-w-md bg-white/5 border border-white/10 rounded-xl p-1.5 focus-within:border-[#F59E0B] transition-colors duration-300">
+          <form onSubmit={handleNewsletterSubmit} className="flex items-center gap-1.5 w-full max-w-md bg-white/5 border border-white/10 rounded-xl p-1.5 focus-within:border-[#F59E0B] transition-colors duration-300">
             <input
               type="email"
               placeholder="Your email address"
               required
-              className="flex-grow bg-transparent text-sm text-white placeholder-white/30 px-3 py-2 outline-none"
+              className="flex-1 min-w-0 bg-transparent text-sm text-white placeholder-white/30 px-3 py-2 outline-none"
             />
             <button
               type="submit"
-              className="bg-[#C62828] hover:bg-[#C62828]/90 text-white py-2 px-6 rounded-lg text-xs font-semibold uppercase tracking-wider flex items-center gap-2 transition-all duration-300 transform active:scale-95"
+              className="shrink-0 bg-[#C62828] hover:bg-[#C62828]/90 text-white py-2 px-4 sm:px-6 rounded-lg text-xs font-semibold uppercase tracking-wider flex items-center justify-center gap-2 transition-all duration-300 transform active:scale-95"
             >
               Subscribe
               <Send className="w-3.5 h-3.5" />
