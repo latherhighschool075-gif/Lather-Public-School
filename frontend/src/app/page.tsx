@@ -371,14 +371,14 @@ export default function HomePage() {
                   className="w-full h-full object-cover object-top hover-zoom-img"
                 />
               </div>
-              <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent p-6 text-white flex flex-col justify-end">
-                <div className="flex flex-wrap items-center gap-2 mb-1">
-                  <span className="font-heading text-base sm:text-lg font-bold text-white">Mr. Kanwar Singh Lather</span>
-                  <span className="text-xs bg-primary/90 text-white font-nav font-bold uppercase tracking-wider px-2 py-0.5 rounded">Director</span>
+              <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent p-4 sm:p-6 text-white flex flex-col justify-end">
+                <div className="flex flex-nowrap items-center gap-1.5 sm:gap-2 mb-1">
+                  <span className="font-heading text-sm sm:text-lg font-bold text-white whitespace-nowrap">Mr. Kanwar Singh Lather</span>
+                  <span className="shrink-0 text-[10px] sm:text-xs bg-primary/90 text-white font-nav font-bold uppercase tracking-wider px-2 py-0.5 rounded">Director</span>
                 </div>
-                <div className="flex flex-wrap items-center gap-2">
-                  <span className="font-heading text-base sm:text-lg font-bold text-white">Ms. Poonam Lather</span>
-                  <span className="text-xs bg-accent text-white font-nav font-bold uppercase tracking-wider px-2 py-0.5 rounded">Principal</span>
+                <div className="flex flex-nowrap items-center gap-1.5 sm:gap-2">
+                  <span className="font-heading text-sm sm:text-lg font-bold text-white whitespace-nowrap">Ms. Poonam Lather</span>
+                  <span className="shrink-0 text-[10px] sm:text-xs bg-accent text-white font-nav font-bold uppercase tracking-wider px-2 py-0.5 rounded">Principal</span>
                 </div>
               </div>
             </div>
